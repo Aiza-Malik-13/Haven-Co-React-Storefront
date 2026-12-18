@@ -2,11 +2,7 @@ Haven & Co. | React Storefront
 
 A responsive e-commerce frontend for 13 products across Accessories, Home and Tech. Shoppers can compare prices in Pakistani rupees, save favourites and try a cash-on-delivery checkout with a printable receipt.
 
-<p align="center">
-  <img src="public/images/tote.jpg" width="31%" alt="Canvas Everyday Tote">
-  <img src="public/images/headphones.jpg" width="31%" alt="Pearl Wireless Headphones">
-  <img src="public/images/lamp.jpg" width="31%" alt="Ivory Table Lamp">
-</p>
+
 
 
 
